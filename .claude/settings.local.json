@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(ls \"D:\\\\\\\\Cursor Project\\\\\\\\First-CC\\\\\\\\node_modules\\\\\\\\.bin\\\\\\\\\")",
+      "Bash(npx electron *)",
+      "Bash(npm install *)",
+      "Bash(npm config *)",
+      "Bash(ELECTRON_MIRROR=\"https://npmmirror.com/mirrors/electron/\" npm install electron@33.2.1 --save-dev)",
+      "Bash(ELECTRON_MIRROR=\"https://npmmirror.com/mirrors/electron/\" npm ls electron-builder)",
+      "Bash(npx electron-builder *)",
+      "Bash(taskkill -f -im electron.exe)",
+      "Bash(cmd.exe *)",
+      "Bash(taskkill //f //im electron.exe)",
+      "Bash(taskkill //f //im \"electron.exe\")",
+      "Bash(taskkill //f //im \"Electron.exe\")",
+      "Bash(echo \"exit: $?\")",
+      "Bash(ls \"D:\\\\\\\\Cursor Project\\\\\\\\First-CC\\\\\\\\node_modules\\\\\\\\app-builder-bin\")",
+      "Bash(node -e \"const p = require\\('electron-builder/package.json'\\); console.log\\(p.version\\)\")"
+    ]
+  }
+}

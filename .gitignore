@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.cursor-loop-claude.ps1
+.cursor-monitor-claude.ps1
+.npmrc
