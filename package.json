@@ -29,7 +29,8 @@
           ]
         }
       ],
-      "icon": "icon.png"
+      "icon": "icon.png",
+      "signAndEditExecutable": false
     },
     "portable": {
       "artifactName": "PomodoroTimer.exe"
@@ -40,5 +41,8 @@
       "index.html",
       "icon.png"
     ]
+  },
+  "dependencies": {
+    "app-builder-bin": "^4.2.0"
   }
 }
